@@ -8,6 +8,8 @@
 
 *A fast, lightweight, lossless single-file Markdown viewer & live-preview editor for Windows.*
 
+**简体中文** | [English](README.en.md)
+
 [![Release](https://img.shields.io/github/v/release/ysrrsy/MdLite?style=flat-square&color=5b5bd6)](https://github.com/ysrrsy/MdLite/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/ysrrsy/MdLite/ci.yml?style=flat-square&label=CI)](https://github.com/ysrrsy/MdLite/actions)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078d4?style=flat-square)](https://github.com/ysrrsy/MdLite/releases)
