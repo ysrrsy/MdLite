@@ -1,0 +1,22 @@
+# 构建产物
+dist/
+web/dist/
+/portable/
+host/bin/
+host/obj/
+host.Tests/bin/
+host.Tests/obj/
+TestResults/
+
+# 依赖
+web/node_modules/
+
+# 编辑器 / 系统
+.vs/
+.vscode/
+*.user
+Thumbs.db
+desktop.ini
+
+# Obsidian（项目放在 Obsidian 库里时）
+.obsidian/
